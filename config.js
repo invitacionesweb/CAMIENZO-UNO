@@ -31,9 +31,9 @@ textoUbicacion2: "",
   // --- COLORES ---
   colores: {
     color0: "#ffffff",
-    color1: "#9CC9A0",
+    color1: "##A38872",
     color2: "#f3f8ee",
-    color3: "#9CC9A0",
+    color3: "##A38872",
   },
 
   // --- TÍTULO DE LA PESTAÑA ---
